@@ -1,0 +1,2 @@
+import os; d = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output'); os.makedirs(d, exist_ok=True); s = 'I accidentally put my hands in a giant meat grinder'; print(s); open(os.path.join(d, 'entry.txt'), 'w').write(s)
+# end
